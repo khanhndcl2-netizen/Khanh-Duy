@@ -1,0 +1,37 @@
+appId: com.laman.aodai.pos
+productName: Lâm An POS
+copyright: Copyright © 2026 Lâm An Áo Dài
+directories:
+  output: release
+  buildResources: electron/assets
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+asar: true
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  icon: electron/assets/icon.ico
+  artifactName: LamAn-POS-Setup-${version}.${ext}
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Lâm An POS
+mac:
+  category: public.app-category.business
+  icon: electron/assets/icon.png
+  target:
+    - target: dmg
+      arch:
+        - universal
+  artifactName: LamAn-POS-${version}-${arch}.${ext}
+dmg:
+  title: Lâm An POS

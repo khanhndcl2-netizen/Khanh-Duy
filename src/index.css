@@ -1,0 +1,210 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: 'Google Sans', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
+  }
+
+  html {
+    font-size: 15.5px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f4f6f8;
+    color: #212b36;
+    line-height: 1.5;
+    letter-spacing: -0.01em;
+    transition: background-color 200ms ease, color 200ms ease;
+  }
+
+  .dark body {
+    background-color: #0f141c;
+    color: #f1f5f9;
+  }
+}
+
+.haravan-canvas,
+.liquid-canvas {
+  background-color: #f4f6f8;
+}
+
+.dark .haravan-canvas,
+.dark .liquid-canvas {
+  background-color: #0f141c;
+}
+
+.haravan-card,
+.glass-panel {
+  background-color: #ffffff;
+  border: 1px solid #dfe3e8;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+
+.dark .haravan-card,
+.dark .glass-panel {
+  background-color: #18202c;
+  border: 1px solid #2d3748;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.haravan-subtle,
+.glass-panel-subtle {
+  background-color: #f9fafb;
+  border: 1px solid #dfe3e8;
+}
+
+.dark .haravan-subtle,
+.dark .glass-panel-subtle {
+  background-color: #1e293b;
+  border: 1px solid #2d3748;
+}
+
+.haravan-dark-pill,
+.glass-obsidian-pill {
+  background-color: #212b36;
+  color: #ffffff;
+  border: 1px solid #212b36;
+}
+
+.dark .haravan-dark-pill,
+.dark .glass-obsidian-pill {
+  background-color: #f1f5f9;
+  color: #0f172a;
+  border: 1px solid #f1f5f9;
+}
+
+.btn-haravan-primary,
+.btn-apple-blue {
+  background-color: #0066ff;
+  color: #ffffff;
+  border: 1px solid #0066ff;
+  transition: background-color 150ms ease, border-color 150ms ease, transform 120ms ease;
+}
+
+.btn-haravan-primary:hover,
+.btn-apple-blue:hover {
+  background-color: #0052cc;
+  border-color: #0052cc;
+}
+
+.btn-haravan-primary:active,
+.btn-apple-blue:active {
+  transform: scale(0.99);
+}
+
+.btn-haravan-secondary {
+  background-color: #ffffff;
+  color: #212b36;
+  border: 1px solid #c4cdd5;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.btn-haravan-secondary:hover {
+  background-color: #f4f6f8;
+  border-color: #919eab;
+}
+
+.dark .btn-haravan-secondary {
+  background-color: #1e293b;
+  color: #e2e8f0;
+  border: 1px solid #374151;
+}
+
+.dark .btn-haravan-secondary:hover {
+  background-color: #283548;
+  border-color: #4b5563;
+}
+
+.font-display-atelier {
+  font-family: var(--font-sans);
+  letter-spacing: -0.025em;
+}
+
+.font-mono-tabular,
+.font-tabular,
+.tabular-nums {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+.bg-hatch-blue {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(0, 102, 255, 0.2),
+    rgba(0, 102, 255, 0.2) 3px,
+    rgba(219, 234, 254, 0.45) 3px,
+    rgba(219, 234, 254, 0.45) 6px
+  );
+}
+
+.dark .bg-hatch-blue {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(59, 130, 246, 0.28),
+    rgba(59, 130, 246, 0.28) 3px,
+    rgba(59, 130, 246, 0.08) 3px,
+    rgba(59, 130, 246, 0.08) 6px
+  );
+}
+
+.bg-hatch-dark {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.32),
+    rgba(255, 255, 255, 0.32) 3px,
+    rgba(255, 255, 255, 0.08) 3px,
+    rgba(255, 255, 255, 0.08) 6px
+  );
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.45);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.65);
+}
+
+.font-receipt-script {
+  font-family: 'Dancing Script', 'Brush Script MT', cursive;
+}
+
+.font-receipt-serif {
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+}
+
+/* Print Styles for Thermal 80mm / A5 Receipt */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-receipt,
+  #printable-receipt * {
+    visibility: visible;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  #printable-receipt {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    max-width: 84mm;
+    margin: 0 auto;
+    padding: 6mm 4mm;
+    background: #ffffff !important;
+    box-shadow: none !important;
+  }
+}

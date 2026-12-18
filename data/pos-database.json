@@ -1,0 +1,1100 @@
+{
+  "settings": {
+    "shopName": "Áo Dài Em Lụa",
+    "phone": "0908 612 889",
+    "address": "142 Võ Văn Tần, Phường Võ Thị Sáu, Quận 3, TP.HCM",
+    "bankInfo": "Vietcombank · 0071001284921 · AO DAI EM LUA",
+    "bankAccounts": [
+      {
+        "id": "bank-1",
+        "bankName": "Vietcombank",
+        "accountNumber": "0071001284921",
+        "accountHolder": "AO DAI EM LUA",
+        "isDefault": true
+      },
+      {
+        "id": "bank-2",
+        "bankName": "Techcombank",
+        "accountNumber": "19036888999012",
+        "accountHolder": "AO DAI EM LUA",
+        "isDefault": false
+      }
+    ],
+    "defaultRentalDays": 3,
+    "allowPriceEdit": true,
+    "autoPrintReceipt": false,
+    "allowTempBill": true,
+    "receiptFooterNote": "Quý khách vui lòng giữ gìn trang phục, không tự giặt tẩy bằng chất tẩy mạnh. Cảm ơn quý khách.",
+    "receiptDesign": {
+      "template": "classic",
+      "accentColor": "#E57399",
+      "paperTint": "#FFF9FB",
+      "titleFont": "script",
+      "receiptTitle": "Phiếu Thuê Áo Dài",
+      "receiptSubtitle": "CẢM ƠN QUÝ KHÁCH ĐÃ TIN CHỌN!",
+      "barcodeCaption": "QUÉT MÃ ĐƠN KHI NHẬN / TRẢ ÁO DÀI:",
+      "showCornerBows": true,
+      "showDashedFrame": true,
+      "showBarcode": true,
+      "showPaymentHearts": true,
+      "showBankInfo": true,
+      "logoImage": ""
+    }
+  },
+  "products": [
+    {
+      "id": "prod-1",
+      "sku": "AD-CUOI-01",
+      "barcode": "8935001000018",
+      "name": "Áo Dài Cưới Phượng Hoàng Lụa Đỏ",
+      "category": "Áo Dài Cưới",
+      "sizes": [
+        {
+          "size": "S",
+          "stock": 1
+        },
+        {
+          "size": "M",
+          "stock": 2
+        },
+        {
+          "size": "L",
+          "stock": 1
+        }
+      ],
+      "rentalPrice3Days": 950000,
+      "extraDayFee": 180000,
+      "replacementValue": 4500000,
+      "image": "/src/assets/images/aodai_red_bridal_1795268938167.jpg",
+      "fabric": "Lụa tơ tằm thêu tay chỉ vàng",
+      "notes": "Kèm quần lụa đỏ đồng bộ"
+    },
+    {
+      "id": "prod-2",
+      "sku": "AD-CUOI-02",
+      "barcode": "8935001000025",
+      "name": "Áo Dài Cô Dâu Ngọc Trai Trắng Ngà",
+      "category": "Áo Dài Cưới",
+      "sizes": [
+        {
+          "size": "S",
+          "stock": 2
+        },
+        {
+          "size": "M",
+          "stock": 2
+        },
+        {
+          "size": "L",
+          "stock": 1
+        }
+      ],
+      "rentalPrice3Days": 880000,
+      "extraDayFee": 160000,
+      "replacementValue": 3900000,
+      "image": "/src/assets/images/aodai_ivory_pearl_1795268940274.jpg",
+      "fabric": "Lụa satin Nhật đính ngọc trai",
+      "notes": "Phù hợp lễ gia tiên hoặc rước dâu"
+    },
+    {
+      "id": "prod-3",
+      "sku": "AD-TT-03",
+      "barcode": "8935001000032",
+      "name": "Áo Dài Nhung Ngọc Lục Bảo Hoa Sen",
+      "category": "Áo Dài Truyền Thống",
+      "sizes": [
+        {
+          "size": "M",
+          "stock": 2
+        },
+        {
+          "size": "L",
+          "stock": 2
+        },
+        {
+          "size": "XL",
+          "stock": 1
+        }
+      ],
+      "rentalPrice3Days": 650000,
+      "extraDayFee": 120000,
+      "replacementValue": 2800000,
+      "image": "/src/assets/images/aodai_emerald_velvet_1795268941212.jpg",
+      "fabric": "Nhung the cao cấp vẽ tay",
+      "notes": "Phù hợp mẹ cô dâu, sự kiện trang trọng"
+    },
+    {
+      "id": "prod-4",
+      "sku": "AD-CT-04",
+      "barcode": "8935001000049",
+      "name": "Áo Dài Cách Tân Tơ Hồng Phấn",
+      "category": "Áo Dài Cách Tân",
+      "sizes": [
+        {
+          "size": "S",
+          "stock": 3
+        },
+        {
+          "size": "M",
+          "stock": 3
+        },
+        {
+          "size": "L",
+          "stock": 2
+        }
+      ],
+      "rentalPrice3Days": 420000,
+      "extraDayFee": 80000,
+      "replacementValue": 1650000,
+      "image": "/src/assets/images/aodai_pastel_cach_tan_1795268940626.jpg",
+      "fabric": "Tơ organza kèm chân váy xếp ly",
+      "notes": "Kèm chân váy kem dập ly"
+    },
+    {
+      "id": "prod-5",
+      "sku": "AD-NAM-05",
+      "barcode": "8935001000056",
+      "name": "Áo Dài Nam Gấm Xanh Than",
+      "category": "Áo Dài Nam",
+      "sizes": [
+        {
+          "size": "M",
+          "stock": 2
+        },
+        {
+          "size": "L",
+          "stock": 3
+        },
+        {
+          "size": "XL",
+          "stock": 2
+        }
+      ],
+      "rentalPrice3Days": 550000,
+      "extraDayFee": 100000,
+      "replacementValue": 2400000,
+      "image": "/src/assets/images/aodai_navy_male_1795268941039.jpg",
+      "fabric": "Gấm dệt họa tiết chìm",
+      "notes": "Kèm quần tây âu xanh than"
+    },
+    {
+      "id": "prod-6",
+      "sku": "PK-KD-06",
+      "barcode": "8935001000063",
+      "name": "Bộ Khăn Đóng Nhung & Ví Thêu Tay",
+      "category": "Phụ Kiện & Khăn Đóng",
+      "sizes": [
+        {
+          "size": "FreeSize",
+          "stock": 4
+        }
+      ],
+      "rentalPrice3Days": 180000,
+      "extraDayFee": 40000,
+      "replacementValue": 850000,
+      "image": "/src/assets/images/aodai_accessories_khan_dong_1795268941525.jpg",
+      "fabric": "Nhung thêu kim tuyến & ngọc trai",
+      "notes": "Cho thuê lẻ hoặc kèm áo dài cưới"
+    },
+    {
+      "id": "prod-7",
+      "sku": "AD-TT-07",
+      "barcode": "8935001000070",
+      "name": "Áo Dài Bưng Quả Lụa Trắng Ngọc",
+      "category": "Áo Dài Truyền Thống",
+      "sizes": [
+        {
+          "size": "S",
+          "stock": 4
+        },
+        {
+          "size": "M",
+          "stock": 6
+        },
+        {
+          "size": "L",
+          "stock": 4
+        }
+      ],
+      "rentalPrice3Days": 260000,
+      "extraDayFee": 50000,
+      "replacementValue": 1100000,
+      "image": "/src/assets/images/aodai_ivory_pearl_1795268940274.jpg",
+      "fabric": "Lụa Mỹ mềm rũ thoáng mát",
+      "notes": "Có đủ bộ cho đội bưng quả 6–10 người"
+    },
+    {
+      "id": "prod-8",
+      "sku": "AD-NAM-08",
+      "barcode": "8935001000087",
+      "name": "Áo Dài Chú Rể Đỏ Son Phượng Long",
+      "category": "Áo Dài Nam",
+      "sizes": [
+        {
+          "size": "M",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "stock": 2
+        },
+        {
+          "size": "XL",
+          "stock": 1
+        }
+      ],
+      "rentalPrice3Days": 680000,
+      "extraDayFee": 130000,
+      "replacementValue": 3200000,
+      "image": "/src/assets/images/aodai_red_bridal_1795268938167.jpg",
+      "fabric": "Gấm lụa đỏ son dệt nổi",
+      "notes": "Đồng bộ với Áo Dài Cưới AD-CUOI-01"
+    }
+  ],
+  "units": [
+    {
+      "id": "unit-prod-1-S-1",
+      "productId": "prod-1",
+      "unitCode": "AD-CUOI-01-S-01",
+      "size": "S",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-1-M-1",
+      "productId": "prod-1",
+      "unitCode": "AD-CUOI-01-M-01",
+      "size": "M",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:30:20.712Z"
+    },
+    {
+      "id": "unit-prod-1-M-2",
+      "productId": "prod-1",
+      "unitCode": "AD-CUOI-01-M-02",
+      "size": "M",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-1-L-1",
+      "productId": "prod-1",
+      "unitCode": "AD-CUOI-01-L-01",
+      "size": "L",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-2-S-1",
+      "productId": "prod-2",
+      "unitCode": "AD-CUOI-02-S-01",
+      "size": "S",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-2-S-2",
+      "productId": "prod-2",
+      "unitCode": "AD-CUOI-02-S-02",
+      "size": "S",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-2-M-1",
+      "productId": "prod-2",
+      "unitCode": "AD-CUOI-02-M-01",
+      "size": "M",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:35:45.728Z"
+    },
+    {
+      "id": "unit-prod-2-M-2",
+      "productId": "prod-2",
+      "unitCode": "AD-CUOI-02-M-02",
+      "size": "M",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-2-L-1",
+      "productId": "prod-2",
+      "unitCode": "AD-CUOI-02-L-01",
+      "size": "L",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-3-M-1",
+      "productId": "prod-3",
+      "unitCode": "AD-TT-03-M-01",
+      "size": "M",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-3-M-2",
+      "productId": "prod-3",
+      "unitCode": "AD-TT-03-M-02",
+      "size": "M",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-3-L-1",
+      "productId": "prod-3",
+      "unitCode": "AD-TT-03-L-01",
+      "size": "L",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:30:21.536Z"
+    },
+    {
+      "id": "unit-prod-3-L-2",
+      "productId": "prod-3",
+      "unitCode": "AD-TT-03-L-02",
+      "size": "L",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-3-XL-1",
+      "productId": "prod-3",
+      "unitCode": "AD-TT-03-XL-01",
+      "size": "XL",
+      "status": "available",
+      "updatedAt": "2026-11-22T08:44:16.179Z"
+    },
+    {
+      "id": "unit-prod-4-S-1",
+      "productId": "prod-4",
+      "unitCode": "AD-CT-04-S-01",
+      "size": "S",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-4-S-2",
+      "productId": "prod-4",
+      "unitCode": "AD-CT-04-S-02",
+      "size": "S",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-4-S-3",
+      "productId": "prod-4",
+      "unitCode": "AD-CT-04-S-03",
+      "size": "S",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-4-M-1",
+      "productId": "prod-4",
+      "unitCode": "AD-CT-04-M-01",
+      "size": "M",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-4-M-2",
+      "productId": "prod-4",
+      "unitCode": "AD-CT-04-M-02",
+      "size": "M",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-4-M-3",
+      "productId": "prod-4",
+      "unitCode": "AD-CT-04-M-03",
+      "size": "M",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-4-L-1",
+      "productId": "prod-4",
+      "unitCode": "AD-CT-04-L-01",
+      "size": "L",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-4-L-2",
+      "productId": "prod-4",
+      "unitCode": "AD-CT-04-L-02",
+      "size": "L",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-5-M-1",
+      "productId": "prod-5",
+      "unitCode": "AD-NAM-05-M-01",
+      "size": "M",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-5-M-2",
+      "productId": "prod-5",
+      "unitCode": "AD-NAM-05-M-02",
+      "size": "M",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-5-L-1",
+      "productId": "prod-5",
+      "unitCode": "AD-NAM-05-L-01",
+      "size": "L",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:35:45.728Z"
+    },
+    {
+      "id": "unit-prod-5-L-2",
+      "productId": "prod-5",
+      "unitCode": "AD-NAM-05-L-02",
+      "size": "L",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-5-L-3",
+      "productId": "prod-5",
+      "unitCode": "AD-NAM-05-L-03",
+      "size": "L",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-5-XL-1",
+      "productId": "prod-5",
+      "unitCode": "AD-NAM-05-XL-01",
+      "size": "XL",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-5-XL-2",
+      "productId": "prod-5",
+      "unitCode": "AD-NAM-05-XL-02",
+      "size": "XL",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-6-FreeSize-1",
+      "productId": "prod-6",
+      "unitCode": "PK-KD-06-FreeSize-01",
+      "size": "FreeSize",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:30:19.745Z"
+    },
+    {
+      "id": "unit-prod-6-FreeSize-2",
+      "productId": "prod-6",
+      "unitCode": "PK-KD-06-FreeSize-02",
+      "size": "FreeSize",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-6-FreeSize-3",
+      "productId": "prod-6",
+      "unitCode": "PK-KD-06-FreeSize-03",
+      "size": "FreeSize",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-6-FreeSize-4",
+      "productId": "prod-6",
+      "unitCode": "PK-KD-06-FreeSize-04",
+      "size": "FreeSize",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-7-S-1",
+      "productId": "prod-7",
+      "unitCode": "AD-TT-07-S-01",
+      "size": "S",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-7-S-2",
+      "productId": "prod-7",
+      "unitCode": "AD-TT-07-S-02",
+      "size": "S",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-7-S-3",
+      "productId": "prod-7",
+      "unitCode": "AD-TT-07-S-03",
+      "size": "S",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-7-S-4",
+      "productId": "prod-7",
+      "unitCode": "AD-TT-07-S-04",
+      "size": "S",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-7-M-1",
+      "productId": "prod-7",
+      "unitCode": "AD-TT-07-M-01",
+      "size": "M",
+      "status": "maintenance",
+      "updatedAt": "2026-11-22T07:30:29.159Z",
+      "laundryNote": "Kiểm tra sửa áo"
+    },
+    {
+      "id": "unit-prod-7-M-2",
+      "productId": "prod-7",
+      "unitCode": "AD-TT-07-M-02",
+      "size": "M",
+      "status": "maintenance",
+      "updatedAt": "2026-11-22T07:30:38.377Z",
+      "laundryNote": "Kiểm tra sửa áo"
+    },
+    {
+      "id": "unit-prod-7-M-3",
+      "productId": "prod-7",
+      "unitCode": "AD-TT-07-M-03",
+      "size": "M",
+      "status": "maintenance",
+      "updatedAt": "2026-11-22T07:30:39.156Z",
+      "laundryNote": "Kiểm tra sửa áo"
+    },
+    {
+      "id": "unit-prod-7-M-4",
+      "productId": "prod-7",
+      "unitCode": "AD-TT-07-M-04",
+      "size": "M",
+      "status": "maintenance",
+      "updatedAt": "2026-11-22T07:30:39.545Z",
+      "laundryNote": "Kiểm tra sửa áo"
+    },
+    {
+      "id": "unit-prod-7-M-5",
+      "productId": "prod-7",
+      "unitCode": "AD-TT-07-M-05",
+      "size": "M",
+      "status": "maintenance",
+      "updatedAt": "2026-11-22T07:30:39.909Z",
+      "laundryNote": "Kiểm tra sửa áo"
+    },
+    {
+      "id": "unit-prod-7-M-6",
+      "productId": "prod-7",
+      "unitCode": "AD-TT-07-M-06",
+      "size": "M",
+      "status": "maintenance",
+      "updatedAt": "2026-11-22T07:30:40.213Z",
+      "laundryNote": "Kiểm tra sửa áo"
+    },
+    {
+      "id": "unit-prod-7-L-1",
+      "productId": "prod-7",
+      "unitCode": "AD-TT-07-L-01",
+      "size": "L",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-7-L-2",
+      "productId": "prod-7",
+      "unitCode": "AD-TT-07-L-02",
+      "size": "L",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-7-L-3",
+      "productId": "prod-7",
+      "unitCode": "AD-TT-07-L-03",
+      "size": "L",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-7-L-4",
+      "productId": "prod-7",
+      "unitCode": "AD-TT-07-L-04",
+      "size": "L",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-8-M-1",
+      "productId": "prod-8",
+      "unitCode": "AD-NAM-08-M-01",
+      "size": "M",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-8-L-1",
+      "productId": "prod-8",
+      "unitCode": "AD-NAM-08-L-01",
+      "size": "L",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-8-L-2",
+      "productId": "prod-8",
+      "unitCode": "AD-NAM-08-L-02",
+      "size": "L",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    },
+    {
+      "id": "unit-prod-8-XL-1",
+      "productId": "prod-8",
+      "unitCode": "AD-NAM-08-XL-01",
+      "size": "XL",
+      "status": "available",
+      "updatedAt": "2026-11-22T07:27:27.163Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": "cust-1795336643688",
+      "name": "231231",
+      "phone": "123123",
+      "cccd": "1231231",
+      "address": "",
+      "measurementsNote": "",
+      "createdAt": "2026-11-22T08:37:23.688Z"
+    },
+    {
+      "id": "cust-1795336634412",
+      "name": "Khanh Duy",
+      "phone": "0989256542",
+      "cccd": "",
+      "address": "",
+      "measurementsNote": "",
+      "createdAt": "2026-11-22T08:37:14.412Z"
+    },
+    {
+      "id": "cust-1",
+      "name": "Trần Minh Thư",
+      "phone": "0912345678",
+      "cccd": "079196004521",
+      "address": "28 Nguyễn Đình Chiểu, Q.1, TP.HCM",
+      "measurementsNote": "Cao 1m62, 50kg · Eo 65cm · Hay đi guốc 7cm",
+      "createdAt": "2026-11-17T09:15:00.000Z"
+    },
+    {
+      "id": "cust-2",
+      "name": "Nguyễn Hoàng Nam",
+      "phone": "0987654321",
+      "cccd": "079094012388",
+      "address": "45 Lê Văn Sỹ, Q.Phú Nhuận, TP.HCM",
+      "measurementsNote": "Cao 1m75, 70kg · Vai rộng, mặc size L",
+      "createdAt": "2026-11-19T14:20:00.000Z"
+    },
+    {
+      "id": "cust-3",
+      "name": "Lê Ngọc Bích",
+      "phone": "0909887766",
+      "cccd": "079188009112",
+      "address": "112 Cách Mạng Tháng 8, Q.3, TP.HCM",
+      "measurementsNote": "Thuê cho mẹ cô dâu, size L, lên gấu 2cm",
+      "createdAt": "2026-11-21T10:05:00.000Z"
+    }
+  ],
+  "promotions": [],
+  "orders": [
+    {
+      "id": "ord-1795336705139",
+      "orderNumber": "AD-2611-004",
+      "createdAt": "2026-11-22T08:38:25.139Z",
+      "status": "returned",
+      "customerId": "cust-1795336643688",
+      "customerName": "231231",
+      "customerPhone": "123123",
+      "customerCccd": "1231231",
+      "pickupDate": "2026-11-22",
+      "returnDate": "2026-11-24",
+      "rentalDays": 3,
+      "items": [
+        {
+          "lineId": "line-1795336660246-3l27",
+          "productId": "prod-3",
+          "sku": "AD-TT-03",
+          "name": "Áo Dài Nhung Ngọc Lục Bảo Hoa Sen",
+          "size": "XL",
+          "quantity": 1,
+          "originalPrice": 650000,
+          "unitPrice": 650000,
+          "discountAmount": 0,
+          "extraDayFee": 120000,
+          "itemNote": "",
+          "image": "/src/assets/images/aodai_emerald_velvet_1795268941212.jpg",
+          "assignedUnitIds": [
+            "unit-prod-3-XL-1"
+          ]
+        }
+      ],
+      "subtotal": 650000,
+      "discountTotal": 0,
+      "shippingFee": 0,
+      "totalAmount": 650000,
+      "paidAmount": 650000,
+      "remainingAmount": 0,
+      "securityDeposit": 0,
+      "cccdVerifiedNoDeposit": true,
+      "collateralType": "cccd",
+      "collateralNote": "Đã xác minh CCCD — Miễn thu tiền cọc",
+      "lateFee": 0,
+      "damageFee": 0,
+      "depositRefunded": false,
+      "isDeliveryLater": false,
+      "shippingAddress": "",
+      "orderNote": "",
+      "paymentHistory": [
+        {
+          "id": "pay-1795336705139",
+          "amount": 650000,
+          "method": "cash",
+          "note": "Thanh toán đủ khi tạo đơn",
+          "timestamp": "2026-11-22T08:38:25.139Z"
+        }
+      ],
+      "actualReturnedAt": "2026-11-22T08:38:44.623Z",
+      "baseTotalAmount": 650000
+    },
+    {
+      "id": "ord-1",
+      "orderNumber": "AD-2611-001",
+      "createdAt": "2026-11-21T10:30:00.000Z",
+      "status": "returned",
+      "customerId": "cust-1",
+      "customerName": "Trần Minh Thư",
+      "customerPhone": "0912345678",
+      "customerCccd": "079196004521",
+      "pickupDate": "2026-11-21",
+      "returnDate": "2026-11-23",
+      "rentalDays": 3,
+      "items": [
+        {
+          "lineId": "line-1",
+          "productId": "prod-1",
+          "sku": "AD-CUOI-01",
+          "name": "Áo Dài Cưới Phượng Hoàng Lụa Đỏ",
+          "size": "M",
+          "quantity": 1,
+          "originalPrice": 950000,
+          "unitPrice": 950000,
+          "discountAmount": 0,
+          "extraDayFee": 180000,
+          "itemNote": "Lên gấu nhẹ 1.5cm",
+          "image": "/src/assets/images/aodai_red_bridal_1795268938167.jpg"
+        },
+        {
+          "lineId": "line-2",
+          "productId": "prod-6",
+          "sku": "PK-KD-06",
+          "name": "Bộ Khăn Đóng Nhung & Ví Thêu Tay",
+          "size": "FreeSize",
+          "quantity": 1,
+          "originalPrice": 180000,
+          "unitPrice": 180000,
+          "discountAmount": 0,
+          "extraDayFee": 40000,
+          "itemNote": "",
+          "image": "/src/assets/images/aodai_accessories_khan_dong_1795268941525.jpg"
+        }
+      ],
+      "subtotal": 1130000,
+      "discountTotal": 0,
+      "shippingFee": 0,
+      "totalAmount": 1130000,
+      "paidAmount": 1130000,
+      "remainingAmount": 0,
+      "securityDeposit": 0,
+      "cccdVerifiedNoDeposit": true,
+      "collateralType": "cccd",
+      "collateralNote": "Đã xác minh ảnh CCCD 079196004521 (miễn tiền cọc)",
+      "lateFee": 0,
+      "damageFee": 0,
+      "depositRefunded": false,
+      "isDeliveryLater": false,
+      "shippingAddress": "",
+      "orderNote": "Khách đã nhận đồ chiều hôm qua",
+      "paymentHistory": [
+        {
+          "id": "pay-1",
+          "amount": 600000,
+          "method": "transfer",
+          "note": "Cọc trước khi lấy đồ",
+          "timestamp": "2026-11-21T10:30:00.000Z"
+        },
+        {
+          "id": "pay-1795332615957",
+          "amount": 530000,
+          "method": "cash",
+          "note": "Tất toán khi khách trả đồ",
+          "timestamp": "2026-11-22T07:30:15.956Z"
+        }
+      ],
+      "actualReturnedAt": "2026-11-22T07:30:15.956Z",
+      "baseTotalAmount": 1130000
+    },
+    {
+      "id": "ord-2",
+      "orderNumber": "AD-2611-002",
+      "createdAt": "2026-11-22T08:45:00.000Z",
+      "status": "returned",
+      "customerId": "cust-2",
+      "customerName": "Nguyễn Hoàng Nam",
+      "customerPhone": "0987654321",
+      "customerCccd": "079094012388",
+      "pickupDate": "2026-11-23",
+      "returnDate": "2026-11-25",
+      "rentalDays": 3,
+      "items": [
+        {
+          "lineId": "line-3",
+          "productId": "prod-5",
+          "sku": "AD-NAM-05",
+          "name": "Áo Dài Nam Gấm Xanh Than",
+          "size": "L",
+          "quantity": 1,
+          "originalPrice": 550000,
+          "unitPrice": 550000,
+          "discountAmount": 0,
+          "extraDayFee": 100000,
+          "itemNote": "",
+          "image": "/src/assets/images/aodai_navy_male_1795268941039.jpg",
+          "assignedUnitIds": [
+            "unit-prod-5-L-1"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "productId": "prod-2",
+          "sku": "AD-CUOI-02",
+          "name": "Áo Dài Cô Dâu Ngọc Trai Trắng Ngà",
+          "size": "M",
+          "quantity": 1,
+          "originalPrice": 880000,
+          "unitPrice": 880000,
+          "discountAmount": 0,
+          "extraDayFee": 160000,
+          "itemNote": "",
+          "image": "/src/assets/images/aodai_ivory_pearl_1795268940274.jpg",
+          "assignedUnitIds": [
+            "unit-prod-2-M-1"
+          ]
+        }
+      ],
+      "subtotal": 1430000,
+      "discountTotal": 0,
+      "shippingFee": 0,
+      "totalAmount": 1450000,
+      "paidAmount": 1450000,
+      "remainingAmount": 0,
+      "securityDeposit": 0,
+      "cccdVerifiedNoDeposit": true,
+      "collateralType": "cccd",
+      "collateralNote": "Đã xác minh CCCD khi đặt lịch",
+      "lateFee": 20000,
+      "damageFee": 0,
+      "depositRefunded": false,
+      "isDeliveryLater": false,
+      "shippingAddress": "",
+      "orderNote": "Khách hẹn 9h sáng mai ghé thử lại và lấy áo",
+      "paymentHistory": [
+        {
+          "id": "pay-2",
+          "amount": 500000,
+          "method": "cash",
+          "note": "Đặt cọc giữ lịch",
+          "timestamp": "2026-11-22T08:45:00.000Z"
+        },
+        {
+          "id": "pay-1795332925046",
+          "amount": 950000,
+          "method": "cash",
+          "note": "Tất toán khi khách trả đồ",
+          "timestamp": "2026-11-22T07:35:25.046Z"
+        }
+      ],
+      "actualReturnedAt": "2026-11-22T07:35:25.046Z",
+      "baseTotalAmount": 1430000
+    },
+    {
+      "id": "ord-3",
+      "orderNumber": "AD-2611-003",
+      "createdAt": "2026-11-17T15:10:00.000Z",
+      "status": "returned",
+      "customerId": "cust-3",
+      "customerName": "Lê Ngọc Bích",
+      "customerPhone": "0909887766",
+      "customerCccd": "079188009112",
+      "pickupDate": "2026-11-17",
+      "returnDate": "2026-11-19",
+      "actualReturnedAt": "2026-11-19T17:30:00.000Z",
+      "rentalDays": 3,
+      "items": [
+        {
+          "lineId": "line-5",
+          "productId": "prod-3",
+          "sku": "AD-TT-03",
+          "name": "Áo Dài Nhung Ngọc Lục Bảo Hoa Sen",
+          "size": "L",
+          "quantity": 1,
+          "originalPrice": 650000,
+          "unitPrice": 650000,
+          "discountAmount": 0,
+          "extraDayFee": 120000,
+          "itemNote": "",
+          "image": "/src/assets/images/aodai_emerald_velvet_1795268941212.jpg"
+        }
+      ],
+      "subtotal": 650000,
+      "discountTotal": 0,
+      "shippingFee": 0,
+      "totalAmount": 650000,
+      "paidAmount": 650000,
+      "remainingAmount": 0,
+      "securityDeposit": 500000,
+      "collateralType": "cash_deposit",
+      "collateralNote": "Đã hoàn lại cọc thế chân 500.000₫",
+      "lateFee": 0,
+      "damageFee": 0,
+      "depositRefunded": true,
+      "isDeliveryLater": false,
+      "shippingAddress": "",
+      "orderNote": "Áo đang được gửi giặt hấp sau khi trả",
+      "paymentHistory": [
+        {
+          "id": "pay-3",
+          "amount": 650000,
+          "method": "cash",
+          "note": "Thanh toán đủ",
+          "timestamp": "2026-11-17T15:10:00.000Z"
+        }
+      ],
+      "baseTotalAmount": 650000
+    }
+  ],
+  "shifts": [],
+  "categories": [
+    "Áo Dài Cưới",
+    "Áo Dài Truyền Thống",
+    "Áo Dài Cách Tân",
+    "Áo Dài Nam",
+    "Phụ Kiện & Khăn Đóng"
+  ],
+  "cashTransactions": [
+    {
+      "id": "tx-pay-pay-2",
+      "orderId": "ord-2",
+      "orderNumber": "AD-2611-002",
+      "customerName": "Nguyễn Hoàng Nam",
+      "type": "rental_in",
+      "direction": "in",
+      "amount": 500000,
+      "method": "cash",
+      "note": "Đặt cọc giữ lịch",
+      "timestamp": "2026-11-22T08:45:00.000Z"
+    },
+    {
+      "id": "tx-pay-pay-1795336705139",
+      "orderId": "ord-1795336705139",
+      "orderNumber": "AD-2611-004",
+      "customerName": "231231",
+      "type": "rental_in",
+      "direction": "in",
+      "amount": 650000,
+      "method": "cash",
+      "note": "Thanh toán đủ khi tạo đơn",
+      "timestamp": "2026-11-22T08:38:25.139Z"
+    },
+    {
+      "id": "tx-pay-pay-1795332925046",
+      "orderId": "ord-2",
+      "orderNumber": "AD-2611-002",
+      "customerName": "Nguyễn Hoàng Nam",
+      "type": "rental_in",
+      "direction": "in",
+      "amount": 950000,
+      "method": "cash",
+      "note": "Tất toán khi khách trả đồ",
+      "timestamp": "2026-11-22T07:35:25.046Z"
+    },
+    {
+      "id": "tx-pay-pay-1795332615957",
+      "orderId": "ord-1",
+      "orderNumber": "AD-2611-001",
+      "customerName": "Trần Minh Thư",
+      "type": "rental_in",
+      "direction": "in",
+      "amount": 530000,
+      "method": "cash",
+      "note": "Tất toán khi khách trả đồ",
+      "timestamp": "2026-11-22T07:30:15.956Z"
+    },
+    {
+      "id": "tx-pay-pay-1",
+      "orderId": "ord-1",
+      "orderNumber": "AD-2611-001",
+      "customerName": "Trần Minh Thư",
+      "type": "rental_in",
+      "direction": "in",
+      "amount": 600000,
+      "method": "transfer",
+      "note": "Cọc trước khi lấy đồ",
+      "timestamp": "2026-11-21T10:30:00.000Z"
+    },
+    {
+      "id": "tx-dep-out-ord-3",
+      "orderId": "ord-3",
+      "orderNumber": "AD-2611-003",
+      "customerName": "Lê Ngọc Bích",
+      "type": "deposit_refund",
+      "direction": "out",
+      "amount": 500000,
+      "method": "cash",
+      "note": "Hoàn trả tiền cọc thế chân cho khách",
+      "timestamp": "2026-11-19T17:30:00.000Z"
+    },
+    {
+      "id": "tx-pay-pay-3",
+      "orderId": "ord-3",
+      "orderNumber": "AD-2611-003",
+      "customerName": "Lê Ngọc Bích",
+      "type": "rental_in",
+      "direction": "in",
+      "amount": 650000,
+      "method": "cash",
+      "note": "Thanh toán đủ",
+      "timestamp": "2026-11-17T15:10:00.000Z"
+    },
+    {
+      "id": "tx-dep-in-ord-3",
+      "orderId": "ord-3",
+      "orderNumber": "AD-2611-003",
+      "customerName": "Lê Ngọc Bích",
+      "type": "deposit_in",
+      "direction": "in",
+      "amount": 500000,
+      "method": "cash",
+      "note": "Nhận tiền cọc thế chân (giữ hộ)",
+      "timestamp": "2026-11-17T15:10:00.000Z"
+    }
+  ]
+}
